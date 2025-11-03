@@ -1,0 +1,16 @@
+# 機密が混ざりやすいものは除外する
+.serena/
+
+# 環境変数は除外する
+.vscode/
+.env
+
+# ユーザーの興味そのものであるファイルは除外する
+*.txt
+*.pdf
+data/
+vault/
+vault*
+note*
+obsidian/
+
